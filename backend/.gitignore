@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+*/.env.
+
+# Logs
+*.log
+logs/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Testing
+.nyc_output/
+
+# Docker
+.docker/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+coverage/
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+# Firebase Admin SDK private key
+backend/services/auth/serviceAccountKey.json
+**/serviceAccountKey.json
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+
+# OS and editor files
+.DS_Store
+.vscode/
